@@ -52,6 +52,4 @@ An educational, mobile-first single-page web application explaining major events
    npm run build
    ```
 
-## Deploying to Vercel
 
-See `DEPLOYMENT.md` for complete step-by-step instructions on deploying to Vercel, configuring `NEWSDATA_API_KEY`, and verifying `/api/news` and SPA rewrites.
