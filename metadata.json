@@ -1,0 +1,6 @@
+{
+  "name": "A Brief to Major Nepal Economy Events",
+  "description": "An interactive educational explorer of major milestones, shocks, and structural shifts in Nepal's economy with bilingual EN/NE data visualizations, timeline, map, and quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

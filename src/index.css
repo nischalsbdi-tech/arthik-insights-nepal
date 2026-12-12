@@ -1,0 +1,76 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-nepal-crimson: #DC143C;
+  --color-nepal-crimson-dark: #A50E2D;
+  --color-nepal-blue: #003893;
+  --color-nepal-blue-light: #1E56B0;
+  --color-nepal-gold: #F2B705;
+}
+
+@layer base {
+  :root {
+    --font-display: 'Fraunces', 'Noto Sans Devanagari', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+    --nepal-crimson: #DC143C;
+    --nepal-crimson-deep: #A50E2D;
+    --nepal-blue: #003893;
+    --nepal-gold: #F2B705;
+    --nepal-surface: #FFFFFF;
+    --nepal-canvas: #F7F7F8;
+  }
+
+  .dark {
+    --nepal-crimson: #DC143C;
+    --nepal-crimson-deep: #8F0D27;
+    --nepal-blue: #003893;
+    --nepal-gold: #F2B705;
+    --nepal-surface: #111827;
+    --nepal-canvas: #0A0F1C;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Decorative Nepal Flag Double-Pennon Shape (two stacked triangles via CSS clip-path) */
+.nepal-pennon-top {
+  clip-path: polygon(0 0, 100% 52%, 0 100%);
+}
+
+.nepal-pennon-bottom {
+  clip-path: polygon(0 0, 100% 62%, 0 100%);
+}
